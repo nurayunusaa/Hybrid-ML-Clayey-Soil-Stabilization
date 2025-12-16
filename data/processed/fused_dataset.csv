@@ -1,0 +1,5 @@
+Source,Wood_Ash_pct,NaCl_pct,Curing_Days,Plasticity_Index,UCS_kPa,CBR_pct
+Real,10,5,14,30,215,14.8
+Real,15,10,28,28,265,19.5
+Synthetic,12,8,21,29,245,17.2
+Synthetic,18,12,28,27,275,20.4

@@ -1,0 +1,6 @@
+Binary PyTorch model file
+(Generated after training the unified hybrid framework)
+
+File name: hybrid_model.pth
+Framework: PyTorch
+Purpose: Inference and reproducibility

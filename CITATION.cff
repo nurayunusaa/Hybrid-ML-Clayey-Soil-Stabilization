@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: Hybrid Machine Learning Framework for Clayey Soil Stabilization
+authors:
+  - family-names: Yunusa
+    given-names: Nura
+version: 1.0.0
+doi: 10.5281/zenodo.XXXXXXX
+repository-code: https://github.com/your-username/Hybrid-ML-Clayey-Soil-Stabilization
+license: MIT

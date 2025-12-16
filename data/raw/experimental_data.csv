@@ -1,0 +1,11 @@
+
+---
+
+## 📁 `data/raw/experimental_data.csv`
+
+```csv
+Sample_ID,Wood_Ash_pct,NaCl_pct,Curing_Days,Plasticity_Index,UCS_kPa,CBR_pct
+S1,5,5,7,32,180,11.2
+S2,10,5,14,30,215,14.8
+S3,15,10,28,28,265,19.5
+S4,20,15,28,27,290,22.1
