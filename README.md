@@ -24,4 +24,5 @@ and practical geotechnical applicability.
 ## How to Reproduce Results
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/Hybrid-ML-Clayey-Soil-Stabilization.git
+   git clone https://github.com/nurayunusaa/Hybrid-ML-Clayey-Soil-Stabilization.git
+
